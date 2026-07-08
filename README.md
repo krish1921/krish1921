@@ -39,12 +39,7 @@ I'm passionate about building modern web applications, solving problems through 
 - Node.js
 - Express.js
 - MongoDB
-- Data Structures & Algorithms
-
----
-
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krish1921&layout=compact&hide_border=true)
+- Data Structures & Algorithms in C++
 
 ---
 
